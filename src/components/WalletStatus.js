@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 
-const WalletStatus = () => {
+const WalletStatus = () => {// add a comment
+// updated for PR fix
   const [account, setAccount] = useState(null);
 
   useEffect(() => {
